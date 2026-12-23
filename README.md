@@ -1,3 +1,5 @@
 # Preference store
 
 Configure its URL, branch and visibility in the AI platform; never use the harness itself as a personal store. Use the shared preference knowledge contract v0.1 from the installed harness. Review all content before publishing. This store contains generic defaults and explicitly approved, publication-safe preferences. principles.md contains general principles; structured files contain dimensions, intents, active preferences and pending candidates. examples.md is illustrative. Consolidation is manually triggered. Git history records revisions; do not publish raw conversations or private evidence.
+
+Personal Rules are maintained separately under [rules/](rules/). Use the [Personal Rules Contract](https://github.com/ochowei/my-ai-harness/blob/d338133ad946773f0bbb0ee89d2f193e4ac93b84/shared/personal-rules/contract.md) and [Bootstrap](https://github.com/ochowei/my-ai-harness/blob/d338133ad946773f0bbb0ee89d2f193e4ac93b84/shared/personal-rules/bootstrap.md) from the approved Harness revision. Rules require explicit user approval and are not modified by Preference Learning or Consolidation.
