@@ -86,3 +86,15 @@ PR 提交、任務結案及過渡性檔案處置。
 - 反面例子：
   1. 新功能的 CI 已通過，AI 立即標記計畫 Completed，但 main 仍包含三個只用於本次驗收的 Workflow、臨時腳本與重複報告。這些檔案無長期用途，也沒有保留理由，後續每次維護仍須辨識是否能刪除。
   2. 清理時 AI 看到 outputs/index/ip07-formal.yaml 含有舊計畫編號，便與臨時報告一起刪除，另移除仍由 CI 呼叫的腳本。正式研究失去必要索引、CI 引用失效；檔案雖減少，卻破壞了復現能力與既有功能。
+
+## RULE-7
+### Name
+7. Google Drive 檔案存放規範
+### Scope
+AI 助理在 Google Drive 建立、上傳或另存檔案。
+### Requirement
+所有新增檔案必須存放於 `My Drive/chatgpt/` 或其任意層級的子目錄。
+### Prohibition
+不得在上述目錄範圍之外建立新檔案。
+### Exceptions
+經使用者明確核准的單次例外。既有檔案的原地編輯不受此規範限制。

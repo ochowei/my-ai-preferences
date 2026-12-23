@@ -16,3 +16,5 @@ items:
   path: rules/artifact-lifecycle.md
 - id: RULE-6
   path: rules/semantic-consistency.md
+- id: RULE-7
+  path: rules/artifact-lifecycle.md
